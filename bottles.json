@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity_ml": 500,
+    "material": "PET Plastic",
+    "price_usd": 1.00,
+    "type": "Disposable",
+    "weight_g": 20,
+    "lifespan_years": 0.1,
+    "suitable_for": "Cold Drinks",
+    "image_url": "https://example.com/images/aquafina-500ml.jpg"
+  },
+  {
+    "id": 2,
+    "brand": "S'well",
+    "capacity_ml": 750,
+    "material": "Stainless Steel",
+    "price_usd": 35.00,
+    "type": "Reusable (Insulated)",
+    "weight_g": 350,
+    "lifespan_years": 8,
+    "suitable_for": "Hot and Cold Drinks",
+    "image_url": "https://example.com/images/swell-750ml.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Evian",
+    "capacity_ml": 1000,
+    "material": "PET Plastic",
+    "price_usd": 2.50,
+    "type": "Disposable",
+    "weight_g": 30,
+    "lifespan_years": 0.1,
+    "suitable_for": "Cold Drinks",
+    "image_url": "https://example.com/images/evian-1l.jpg"
+  },
+  {
+    "id": 4,
+    "brand": "Hydro Flask",
+    "capacity_ml": 946,
+    "material": "Stainless Steel",
+    "price_usd": 45.00,
+    "type": "Reusable (Insulated)",
+    "weight_g": 420,
+    "lifespan_years": 10,
+    "suitable_for": "Hot and Cold Drinks",
+    "image_url": "https://example.com/images/hydroflask-946ml.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Nalgene",
+    "capacity_ml": 1000,
+    "material": "BPA-Free Tritan Plastic",
+    "price_usd": 15.00,
+    "type": "Reusable",
+    "weight_g": 180,
+    "lifespan_years": 5,
+    "suitable_for": "Cold Drinks",
+    "image_url": "https://example.com/images/nalgene-1l.jpg"
+  }
+]
